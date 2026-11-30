@@ -1,0 +1,13 @@
+Describe your extension(s) here before implementing them.
+
+My extension is going to be replacing the "leading point" of each line with Nyan Cat, and leaving a Rainbow Trail granted
+the 'speed' is positive! If the speed of the animation is negative, then the Tac Nyan (reversed version of Nyan cat) will 
+reverse all of Nyan Cat's hard work ("undoing" the animation). Each path can be rendered with two line types (changed
+with "Trail" dropdown), either a "classic" rainbow OR a shifting rainbow hue that can be changed with the new "Rainbow 
+Intensity!!" slider. Also, the background of the app features animated stars, reminicent of the original Nyan Cat gif but 
+this could be changed to plain black by changing the "Background" dropdown option. A replay button was also added so that 
+the animation could be easily reviewed, too! 
+
+There's also a "Star Catcher" Mini-game added into the site, so that as you play your animation, Nyan Cat (or Tac Nayn...)
+will collect stars as they follow the lines of the animation, and the score of collected stars is stored in the top left corner.
+New star positions can be generated with the "New Stars" button. 
